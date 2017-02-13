@@ -13,12 +13,23 @@ A cohort file is formatted as a comma-delimited text file (.csv). Subject data i
 * There are no rules restricting the number of columns that should be present in the cohort file. However, at least one column must be a subject identifier (not a path to a file).
 * Each input (row) should have a unique set of identifiers. If any row has the same set of identifiers as a previous row, then the XCP Engine will automatically delete that row in order to prevent a processing conflict.
 * Each row should have the same number of columns, but columns may be blank if data is missing.
+* Columns corresponding to subject identifiers should precede columns corresponding to input paths.
+* At this time, the recommended format for cohort files is as follows:
+```
+SUBJECT_IDENTIFIER_1,SUBJECT_IDENTIFIER_2,...,PATH_TO_BOLD_TIMESERIES,ANTS_CT_OUTPUT_PATH,OTHER_INPUT_PATH_1,...
+```
 
 #### Exercise
 
-Consider a 
+Imagine that you want to analyse three resting fMRI timeseries. To analyse these timeseries, you will need:
 
-Examine each of the below cohort files, 
+1. the resting fMRI timeseries;
+
+2. the output of the anatomical processing stream (ANTs Cortical Thickness), which enables registration of subject-specific images to a standard template;
+
+3. 
+
+Examine each of the below cohort files, and 
 
 >This cohort file is **VALID**
 ```
@@ -29,7 +40,16 @@ SUBJ002,SCAN001
 
 ‌‌ 
 
->This cohort file is **VALID** 
+>This cohort file is **VALID**
+```
+STUDY1,SUBJ001,SCAN001
+STUDY2,SUBJ001,SCAN002
+STUDY1,SUBJ002,SCAN001
+```
+
+‌‌ 
+
+>This cohort file is **VALID**. A cohort file with all input paths explicated will always be valid because it does not rely upon uniformity
 ```
 SUBJ001,SCAN001,/data/raw/nifti/SUBJ001/SCAN001/rest/rest.nii.gz,/data/processed/anat/antsCorticalThickness/SUBJ001/SCAN001/,/data/processed/dico/SUBJ001/SCAN001/
 SUBJ001,SCAN002,/data/raw/nifti/SUBJ001/SCAN002/rest/rest.nii.gz,/data/processed/anat/antsCorticalThickness/SUBJ001/SCAN002/,
@@ -38,7 +58,7 @@ SUBJ002,SCAN001,/data/raw/nifti/SUBJ002/SCAN001/rest/rest.nii.gz,/data/processed
 
 ‌‌ 
 
->This cohort file is **INVALID**
+>This cohort file is **INVALID** because the columns corresponding to image paths precede the columns corresponding to subject identifiers.
 ```
 /data/raw/nifti/SUBJ001/SCAN001/rest/rest.nii.gz,/data/processed/anat/antsCorticalThickness/SUBJ001/SCAN001/,SUBJ001,SCAN001
 /data/raw/nifti/SUBJ001/SCAN002/rest/rest.nii.gz,/data/processed/anat/antsCorticalThickness/SUBJ001/SCAN002/,SUBJ001,SCAN002
@@ -47,7 +67,7 @@ SUBJ002,SCAN001,/data/raw/nifti/SUBJ002/SCAN001/rest/rest.nii.gz,/data/processed
 
 ‌‌ 
 
->This cohort file is **INVALID**
+>This cohort file is **INVALID** because the set of subject identifiers is identical for the first two inputs.
 ```
 SUBJ001,/data/raw/nifti/SUBJ001/SCAN001/rest/rest.nii.gz,/data/processed/anat/antsCorticalThickness/SUBJ001/SCAN001/,/data/processed/dico/SUBJ001/SCAN001/
 SUBJ001,/data/raw/nifti/SUBJ001/SCAN002/rest/rest.nii.gz,/data/processed/anat/antsCorticalThickness/SUBJ001/SCAN002/,
@@ -56,7 +76,7 @@ SUBJ002,/data/raw/nifti/SUBJ002/SCAN001/rest/rest.nii.gz,/data/processed/anat/an
 
 ‌‌ 
 
->This cohort file is **INVALID**
+>This cohort file is **INVALID** because it does not specify subject identifiers.
 ```
 /data/raw/nifti/SUBJ001/SCAN001/rest/rest.nii.gz,/data/processed/anat/antsCorticalThickness/SUBJ001/SCAN001/
 /data/raw/nifti/SUBJ001/SCAN002/rest/rest.nii.gz,/data/processed/anat/antsCorticalThickness/SUBJ001/SCAN002/
