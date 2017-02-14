@@ -102,6 +102,10 @@ This cohort file is **INVALID** because it does not specify subject identifiers.
 
 ### Preparation
 
-To prepare a cohort file, first determine the general directory structure of the dataset that you intend to analyse. Locate the timeseries that are to be the primary objects of analysis, and locate any ancillary images and directories to be used in the analysis (for instance, the directory containing transforms between subject space and standard space). Determine where in the 
+To prepare a cohort file, first determine the general directory structure of the dataset that you intend to analyse. Locate the timeseries that are to be the primary objects of analysis, and locate any ancillary images and directories to be used in the analysis (for instance, the directory containing transforms between subject space and standard space).
+
+If you already have subject identifiers in a CSV file, then you may use those identifiers to build your cohort file. Otherwise, it will be necessary to obtain identifiers, for instance by extracting appropriate identifying strings from the file paths. When you have located identifiers and relevant files for each pipeline input, write those to the cohort file.
 
 ### Use
+
+The XCP Engine uses the identifiers entered in the cohort file to localise outputs for each input.
