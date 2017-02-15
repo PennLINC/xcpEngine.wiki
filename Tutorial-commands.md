@@ -27,3 +27,8 @@ Template:
 ```
 /data/joy/BBL/projects/xcpWorkshop/input/template/PNCtemplate2mm.nii.gz
 ```
+
+Example output:
+```
+/data/joy/BBL/projects/xcpWorkshop/output/rest_rciric/rest_rciric_201702150950/
+```
