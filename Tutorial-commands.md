@@ -24,6 +24,7 @@ Begin design setup.
 ```
 
 [@rastko can probably remove "what kind of analysis are you doing?" if have an example design file]
+
 [@rastko need to clean up modules that we don't support]
 
 Example cohort path:
@@ -36,7 +37,9 @@ Template:
 /data/joy/BBL-extend/xcpWorkshop/input/template/PNCtemplate2mm.nii.gz
 ```
 
-[@rastko there is nothing about modules here-- need details, or some explanation-- will lose absolutely everyone here]
+
+[@rastko there is nothing about modules here-- need details, or some explanation-- will lose absolutely everyone here otherwise]
+
 
 Running an analysis:
 ```
