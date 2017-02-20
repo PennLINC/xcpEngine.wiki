@@ -43,6 +43,8 @@ Template:
 
 [@rastko -- need example of cluster-based seed library]
 
+[@rastko-- would remove everything NYI]
+
 Running an analysis:
 ```
 $XCPEDIR/xcpEngine -d ${MY_DESIGN} -m c
