@@ -8,6 +8,8 @@ Edit your `.bash_profile` to include:
 export XCPEDIR={the directory where you installed XCP}
 ```
 
+[@rastko add example XCPEDIR here ]
+
 [@rastko add sourcing step here]
 
 
