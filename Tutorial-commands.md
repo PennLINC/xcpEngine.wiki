@@ -8,6 +8,7 @@ Edit your `.bash_profile` to include:
 export XCPEDIR={the directory where you installed XCP}
 ```
 
+[@rastko add sourcing step here]
 Reset the XCP global settings.
 ```
 ./xcpReset
