@@ -40,6 +40,8 @@ Template:
 
 [@rastko there is nothing about modules here-- need details, or some explanation-- will lose absolutely everyone here otherwise]
 
+[@rastko you really need screenshots of each step]
+
 
 Running an analysis:
 ```
