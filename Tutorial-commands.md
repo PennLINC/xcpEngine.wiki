@@ -43,6 +43,8 @@ Template:
 
 [@rastko -- need example of cluster-based seed library]
 
+[@rastko change gamma default to gamma 1]
+
 [@rastko-- would remove everything NYI]
 
 Running an analysis:
