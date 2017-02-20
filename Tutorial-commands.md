@@ -20,12 +20,12 @@ Begin design setup.
 
 Example cohort path:
 ```
-/data/joy/BBL/projects/xcpWorkshop/config/cohort.csv
+/data/joy/BBL-extend/xcpWorkshop/config/cohort.csv
 ```
 
 Template:
 ```
-/data/joy/BBL/projects/xcpWorkshop/input/template/PNCtemplate2mm.nii.gz
+/data/joy/BBL-extend/xcpWorkshop/input/template/PNCtemplate2mm.nii.gz
 ```
 
 Running an analysis:
@@ -35,5 +35,5 @@ $XCPEDIR/xcpEngine -d ${MY_DESIGN} -m c
 
 Example output:
 ```
-/data/joy/BBL/projects/xcpWorkshop/output/rest_rciric/rest_rciric_201702150950/
+/data/joy/BBL-extend/xcpWorkshop/output/rest_rciric/rest_rciric_201702150950/
 ```
