@@ -37,11 +37,9 @@ Template:
 /data/joy/BBL-extend/xcpWorkshop/input/template/PNCtemplate2mm.nii.gz
 ```
 
+[@rastko prob supply links to screenshots from presentation at each step]
 
-[@rastko there is nothing about modules here-- need details, or some explanation-- will lose absolutely everyone here otherwise]
-
-[@rastko you really need screenshots of each step]
-
+[@rastko need a way to go backwards]
 
 Running an analysis:
 ```
