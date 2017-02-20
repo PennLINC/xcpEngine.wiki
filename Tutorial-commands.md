@@ -39,7 +39,9 @@ Template:
 
 [@rastko prob supply links to screenshots from presentation at each step]
 
-[@rastko need a way to go backwards]
+[@rastko need a way to go backwards in config setup
+
+[@rastko -- need example of cluster-based seed library]
 
 Running an analysis:
 ```
