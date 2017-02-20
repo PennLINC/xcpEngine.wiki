@@ -23,6 +23,9 @@ Begin design setup.
 ./xcpConfig
 ```
 
+[@rastko can probably remove "what kind of analysis are you doing?" if have an example design file]
+
+
 Example cohort path:
 ```
 /data/joy/BBL-extend/xcpWorkshop/config/cohort.csv
